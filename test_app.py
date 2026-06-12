@@ -5,4 +5,4 @@ def test_app_runs():
     assert result.returncode == 0, "App did not run successfully"
 
 test_app_runs()
-print("Test passed!")
+print("Test passed Successfully!")
