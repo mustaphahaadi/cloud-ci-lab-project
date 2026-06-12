@@ -23,3 +23,8 @@ jobs:
 
       - name: Run tests
         run: python test_app.py
+
+      - name: Build Message
+        run: echo "Build completed successfully!"
+
+
